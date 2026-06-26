@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    text-align:center;
+    margin-top:100px;
+    font-family:Arial;
+    background:#f4f6f9;
+}
+
+.btn{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;
+    border:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#result{
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+    color:#2575fc;
+}
+</style>
+</head>
+
+<body>
+
+<button class="btn" onclick="add()">Addition</button>
+<button class="btn" onclick="sub()">Subtraction</button>
+
+<h2 id="result">Answer will appear here</h2>
+
+<script>
+let a = 10;
+let b = 20;
+
+function add(){
+    document.getElementById("result").innerHTML =
+    "Addition = " + (a + b);
+}
+
+function sub(){
+    document.getElementById("result").innerHTML =
+    "Subtraction = " + (a - b);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+    position: relative;
+    display: inline-block;
+}
+
+img {
+    width: 155px;
+    height: 155px;
+    opacity: 0.6;
+    border: 8px solid greenyellow;
+}
+.text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    pointer-events: none; /* ensures hover still works on image */
+}
+
+img:hover {
+    opacity: 1;
+    border: 10px solid pink;
+}
+
+.text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    pointer-events: none; /* ensures hover still works on image */
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <img src="fg" alt="image">
+    <div class="text">Welcome</div>
+</div>
+</body>
+</html>

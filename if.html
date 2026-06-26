@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Decision Statements</title>
+</head>
+
+<body>
+
+<h2>JavaScript Decision Statements</h2>
+
+<p id="result1"></p>
+<p id="result2"></p>
+<p id="result3"></p>
+<p id="result4"></p>
+
+<script>
+
+// IF Statement
+let marks1 = 80;
+
+if(marks1 >= 40)
+{
+    document.getElementById("result1").innerHTML = "IF: Student Passed";
+}
+
+
+// IF ELSE Statement
+let marks2 = 30;
+
+if(marks2 >= 40)
+{
+    document.getElementById("result2").innerHTML = "IF ELSE: Pass";
+}
+else
+{
+    document.getElementById("result2").innerHTML = "IF ELSE: Fail";
+}
+
+
+// ELSE IF Statement
+let marks3 = 85;
+
+if(marks3 >= 90)
+{
+    document.getElementById("result3").innerHTML = "ELSE IF: Grade A+";
+}
+else if(marks3 >= 80)
+{
+    document.getElementById("result3").innerHTML = "ELSE IF: Grade A";
+}
+else if(marks3 >= 70)
+{
+    document.getElementById("result3").innerHTML = "ELSE IF: Grade B";
+}
+else
+{
+    document.getElementById("result3").innerHTML = "ELSE IF: Fail";
+}
+
+
+// SWITCH Statement
+let grade = "A";
+
+switch(grade)
+{
+    case "A+":
+        document.getElementById("result4").innerHTML = "SWITCH: Excellent";
+        break;
+
+    case "A":
+        document.getElementById("result4").innerHTML = "SWITCH: Very Good";
+        break;
+
+    case "B":
+        document.getElementById("result4").innerHTML = "SWITCH: Good";
+        break;
+
+    default:
+        document.getElementById("result4").innerHTML = "SWITCH: Fail";
+}
+
+</script>
+
+</body>
+</html>

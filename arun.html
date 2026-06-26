@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile Card</title>
+
+<style>
+
+/* Element Selector */
+body {
+    background-color: #dff6ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Class Selector */
+.profile-card {
+    width: 350px;
+    background-color: white;
+    margin: 50px auto;
+    padding: 25px;
+    border: 3px solid #0077b6;
+    border-radius: 30px;
+    box-shadow: 1px 10px 30px gray;
+    position: relative;
+}
+
+
+/* ID Selector */
+#topper {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 15px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+
+/* Profile Image */
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 40%;
+    border: 5px solid #0096c7;
+}
+
+
+/* Headings */
+h1 {
+    color: #023e8a;
+    font-size: 28px;
+}
+
+h3 {
+    color: #0096c7;
+}
+
+
+/* Paragraph */
+p {
+    font-size: 16px;
+    color: #333333;
+    text-align: left;
+}
+
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* Different button colors */
+.view {
+    background-color: blue;
+    color: white;
+}
+
+.contact {
+    background-color: #90be6d;
+    color: white;
+}
+
+
+/* Hover Effect */
+button:hover {
+    background-color: #ff006e;
+    color: white;
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="profile-card">
+
+    <div id="topper">
+        TOPPER
+    </div>
+
+
+    <img src="student.jpg" alt="Student Image">
+
+
+    <h1>Student Profile</h1>
+
+    <h3>Computer Science Engineering</h3>
+
+
+    <p><b>Name:</b> Swetha</p>
+
+    <p><b>Department:</b> CSE</p>
+
+    <p><b>College Name:</b> ABC Engineering College</p>
+
+    <p><b>Email Address:</b> swetha@gmail.com</p>
+
+    <p><b>Phone Number:</b> 9876543210</p>
+
+
+    <button class="view">
+        View Profile
+    </button>
+
+
+    <button class="contact">
+        Contact
+    </button>
+
+
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile Card</title>
+
+<style>
+
+/* Element Selector */
+body{
+    background-color: #e6f2ff;
+    font-family: Arial, sans-serif;
+}
+
+/* Class Selector */
+.card{
+    width:350px;
+    background-color:white;
+    border:2px solid black;
+    border-radius:15px;
+    box-shadow:0px 4px 10px gray;
+    padding:20px;
+    margin:50px auto;
+    text-align:center;
+    position:relative;
+}
+
+/* ID Selector */
+#studentName{
+    color:darkblue;
+    font-size:28px;
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid #0066cc;
+}
+
+.dept{
+    color:green;
+    font-weight:bold;
+}
+
+.college{
+    color:purple;
+}
+
+.email{
+    color:brown;
+}
+
+.phone{
+    color:darkred;
+}
+
+/* Buttons */
+.btn{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+    margin:10px 5px;
+}
+
+.view{
+    background-color:#007bff;
+}
+
+.view:hover{
+    background-color:#0056b3;
+}
+
+.contact{
+    background-color:#28a745;
+}
+
+.contact:hover{
+    background-color:#1e7e34;
+}
+
+/* Topper Badge */
+.badge{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background-color:gold;
+    color:red;
+    padding:8px 12px;
+    border-radius:20px;
+    font-weight:bold;
+    z-index:2;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="badge">TOPPER</div>
+
+    <img src="https://via.placeholder.com/120"
+         alt="Student Image"
+         class="profile-img">
+
+    <h2 id="studentName">Preethi</h2>
+
+    <p class="dept"><b>Department:</b> Computer Science</p>
+
+    <p class="college">
+        <b>College Name:</b> ABC Engineering College
+    </p>
+
+    <p class="email">
+        <b>Email:</b> preethi@gmail.com
+    </p>
+
+    <p class="phone">
+        <b>Phone:</b> 9876543210
+    </p>
+
+    <button class="btn view">View Profile</button>
+
+    <button class="btn contact">Contact</button>
+
+</div>
+
+</body>
+</html>
